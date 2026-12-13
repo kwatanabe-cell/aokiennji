@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowDown, ArrowUpRight, Instagram } from 'lucide-react';
-import LemonStoryCarousel from '@/components/LemonStoryCarousel';
 import LemonHeroCarousel from '@/components/LemonHeroCarousel';
 import LemonDemoShop from '@/components/LemonDemoShop';
 import { cafeInstagram } from '@/lib/cafe-content';

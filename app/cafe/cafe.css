@@ -1400,118 +1400,6 @@
   min-width: 0;
   max-width: 100%;
 }
-:where(.cafe-site) .az-carousel {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: #f0f1eb;
-  border: 1px solid #dfe3da;
-  outline-offset: 6px;
-}
-:where(.cafe-site) .az-carousel-image {
-  position: relative;
-  aspect-ratio: 1/1;
-  overflow: hidden;
-  touch-action: pan-y;
-  align-self: center;
-  background: #e8e6dc;
-}
-:where(.cafe-site) .az-carousel-image > img {
-  object-fit: cover;
-  width: 100%;
-  height: 100%;
-  aspect-ratio: 1/1;
-}
-:where(.cafe-site) .az-carousel-image-label {
-  position: absolute;
-  bottom: 18px;
-  left: 20px;
-  background: #182a32cf;
-  color: #fff;
-  padding: 7px 12px;
-  font-size: 9px;
-  letter-spacing: 0.1em;
-}
-:where(.cafe-site) .az-carousel-copy {
-  padding: 42px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-:where(.cafe-site) .az-carousel-copy h3 {
-  font-size: 32px;
-  line-height: 1.6;
-  letter-spacing: 0.06em;
-  font-weight: 400;
-  margin: 0 0 23px;
-}
-:where(.cafe-site) .az-carousel-copy p:not(.az-eyebrow) {
-  font-size: 13px;
-  line-height: 2.15;
-}
-:where(.cafe-site) .az-carousel-detail {
-  color: #6c7776;
-  border-top: 1px solid #cdd4c9;
-  padding-top: 20px;
-  margin-top: 25px;
-}
-:where(.cafe-site) .az-carousel-controls {
-  display: flex;
-  align-items: center;
-  gap: 23px;
-  margin-top: 25px;
-}
-:where(.cafe-site) .az-carousel-controls > button {
-  display: grid;
-  place-items: center;
-  width: 45px;
-  height: 45px;
-  border: 1px solid #b8c3bb;
-  background: transparent;
-  color: #263d3e;
-  transition: background 0.2s;
-}
-:where(.cafe-site) .az-carousel-controls > button:hover {
-  background: #dde4da;
-}
-:where(.cafe-site) .az-carousel-count {
-  font-size: 25px;
-  font-family: Arial, sans-serif;
-}
-:where(.cafe-site) .az-carousel-count small {
-  font-size: 11px;
-  color: #6d7b75;
-}
-:where(.cafe-site) .az-carousel-dots {
-  display: flex;
-  gap: 17px;
-  margin-top: 24px;
-}
-:where(.cafe-site) .az-carousel-dots button {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: transparent;
-  border: 0;
-  padding: 7px 0;
-  font-size: 10px;
-  color: #758075;
-}
-:where(.cafe-site) .az-carousel-dots button span {
-  height: 5px;
-  width: 22px;
-  background: #c1c9bd;
-  display: block;
-}
-:where(.cafe-site) .az-carousel-dots button[aria-pressed='true'] {
-  color: #263c38;
-}
-:where(.cafe-site) .az-carousel-dots button[aria-pressed='true'] span {
-  background: #3e5a4e;
-}
-:where(.cafe-site) .az-carousel-copy > .az-note {
-  font-size: 9px !important;
-  margin-top: 14px;
-}
 :where(.cafe-site) .az-menu-list {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 38px 28px;
@@ -1576,15 +1464,6 @@
   font-size: clamp(33px, 3.55vw, 52px);
 }
 @media (max-width: 1100px) {
-  :where(.cafe-site) .az-carousel-copy {
-    padding: 26px;
-  }
-  :where(.cafe-site) .az-carousel-copy h3 {
-    font-size: 27px;
-  }
-  :where(.cafe-site) .az-carousel-copy p:not(.az-eyebrow) {
-    font-size: 12px;
-  }
   :where(.cafe-site) .az-night {
     padding: 55px 32px;
     gap: 35px;
@@ -1628,34 +1507,6 @@
   :where(.cafe-site) .az-night > .az-wrap {
     max-width: 515px;
     margin: auto;
-  }
-  :where(.cafe-site) .az-carousel {
-    grid-template-columns: 1fr;
-  }
-  :where(.cafe-site) .az-carousel-image {
-    width: 100%;
-    max-width: 650px;
-    margin: auto;
-  }
-  :where(.cafe-site) .az-carousel-copy {
-    padding: 27px 23px;
-  }
-  :where(.cafe-site) .az-carousel-copy h3 {
-    font-size: 28px;
-  }
-  :where(.cafe-site) .az-carousel-copy p:not(.az-eyebrow) {
-    font-size: 12px;
-  }
-  :where(.cafe-site) .az-carousel-detail {
-    padding-top: 16px;
-    margin-top: 20px;
-  }
-  :where(.cafe-site) .az-carousel-controls {
-    margin-top: 20px;
-  }
-  :where(.cafe-site) .az-carousel-controls > button {
-    width: 46px;
-    height: 46px;
   }
   :where(.cafe-site) .az-menu-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
